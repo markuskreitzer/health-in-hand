@@ -55,6 +55,8 @@
     "typescript": "^5.9.3"
   },
   "overrides": {
-    "postcss": "$postcss"
+    "postcss": "$postcss",
+    "cross-spawn": "7.1.2",
+    "dompurify": "3.5.1"
   }
 }
